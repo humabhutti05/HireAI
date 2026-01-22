@@ -1,0 +1,9 @@
+
+{
+  "name": "HireAI - NextGen Recruitment Platform",
+  "description": "A comprehensive job portal featuring AI-powered resume filtering, automated interview scheduling, and AI-led video/audio interview sessions with automated scoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
